@@ -1,1 +1,0 @@
-# Nomer-3-school
