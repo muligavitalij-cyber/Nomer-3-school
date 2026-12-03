@@ -14,7 +14,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.3 "Trebuchet MS",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;min-height:100vh}
 header{background:var(--blue);color:var(--yel);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px}
 .brand{display:flex;align-items:center;gap:14px}
-.logo{width:64px;height:64px;border-radius:12px;background:var(--yel);color:var(--blue);display:grid;place-items:center;font-weight:900;font-size:22px;flex:none;border:2px solid rgba(255,255,255,.25)}
+.logoImg{width:76px;height:76px;border-radius:12px;object-fit:cover;display:block;flex:none;border:2px solid rgba(255,255,255,.25);background:var(--yel)}
 h1{margin:0;font-size:32px;line-height:1;letter-spacing:-.5px}
 header p{margin:6px 0 0;color:#fff;font-size:13px;opacity:.9}
 .controls{display:flex;flex-direction:column;gap:6px;flex:none}
@@ -49,10 +49,10 @@ button:focus-visible{outline:3px solid var(--link);outline-offset:2px}
 <body>
 <header>
   <div class="brand">
-    <div class="logo">№3</div>
+    <img class="logoImg" src="logo.jpg" alt="Тетіївський ліцей №3">
     <div>
       <h1 id="pageTitle">Розклад 7-Б</h1>
-      <p id="pageSub">Школа №3 • 7-Б клас</p>
+      <p id="pageSub">Тетіївський ліцей №3 • 7-Б клас</p>
     </div>
   </div>
   <div class="controls">
@@ -97,7 +97,7 @@ const SB = [
   [
     ["Географія", "17"],
     ["Алгебра", "27"],
-    ["Образотворче мистецтво", "14"],
+    ["STEM", "12-14"],
     ["Українська мова", "29"],
     ["Англійська мова", "9"],
     ["Українська література", "18"],
@@ -213,7 +213,7 @@ function getScheduleData() {
 function syncClassHeader() {
   document.title = `Розклад ${currentClass}`;
   pageTitle.textContent = `Розклад ${currentClass}`;
-  pageSub.textContent = `Школа №3 • ${currentClass} клас`;
+  pageSub.textContent = `Тетіївський ліцей №3 • ${currentClass} клас`;
   classBtn.textContent = `Клас: ${currentClass}`;
 }
 classBtn.addEventListener("click", () => {
